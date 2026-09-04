@@ -1,0 +1,24 @@
+Last updated: 2026-08-14T14:59:38
+
+Files (14):
+  TestAnalysisAppFolder.spec
+  change_log.txt
+  code.txt
+  code_history_log.txt
+  database.js
+  error_log.txt
+  index.html
+  installer.iss
+  main.js
+  package-lock.json
+  package.json
+  preload.js
+  renderer.js
+  style.css
+
+Subdirectories (5):
+  __pycache__
+  build
+  data
+  dist
+  python_backup
